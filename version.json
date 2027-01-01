@@ -1,11 +1,15 @@
 {
-  "version": "0.4.0",
-  "minNativeVersion": "0.2.0",
-  "publishedAt": "2027-01-01T13:05:42.569Z",
-  "notes": "feat(ux): compact equal-height grid, FAB, text AI import, status bar fix, slim settings (v0.4.0)",
-  "bundleFile": "bundles/dist-0.4.0.zip",
+  "version": "0.4.1",
+  "minNativeVersion": "0.4.1",
+  "publishedAt": "2027-01-01T13:31:41.255Z",
+  "notes": "fix(ota): pass required SHA-256 checksum, switch bundle to .dat on tagged CDN, and surface download diagnostics (v0.4.1)",
+  "bundleFile": "bundles/dist-0.4.1.dat",
+  "checksum": "6683a5c7ff1b2bb04e7acfbac12a739c7f46556346497307a653fbfeb1505399",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/InfiCoda/recipe-app-ota@main/bundles/dist-0.4.0.zip",
-    "https://inficoda.github.io/recipe-app-ota/bundles/dist-0.4.0.zip"
+    "https://cdn.jsdelivr.net/gh/InfiCoda/recipe-app-ota@v0.4.1/bundles/dist-0.4.1.dat",
+    "https://fastly.jsdelivr.net/gh/InfiCoda/recipe-app-ota@v0.4.1/bundles/dist-0.4.1.dat",
+    "https://gcore.jsdelivr.net/gh/InfiCoda/recipe-app-ota@v0.4.1/bundles/dist-0.4.1.dat",
+    "https://inficoda.github.io/recipe-app-ota/bundles/dist-0.4.1.dat",
+    "https://raw.githubusercontent.com/InfiCoda/recipe-app-ota/v0.4.1/bundles/dist-0.4.1.dat"
   ]
 }
