@@ -1,11 +1,11 @@
 {
-  "version": "0.3.0",
+  "version": "0.4.0",
   "minNativeVersion": "0.2.0",
-  "publishedAt": "2027-01-01T12:19:53.354Z",
-  "notes": "feat(ux): add friendly errors, Android back navigation, Plan B icons, and release v0.3.0",
-  "bundleFile": "bundles/dist-0.3.0.zip",
+  "publishedAt": "2027-01-01T13:05:42.569Z",
+  "notes": "feat(ux): compact equal-height grid, FAB, text AI import, status bar fix, slim settings (v0.4.0)",
+  "bundleFile": "bundles/dist-0.4.0.zip",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/InfiCoda/recipe-app-ota@main/bundles/dist-0.3.0.zip",
-    "https://inficoda.github.io/recipe-app-ota/bundles/dist-0.3.0.zip"
+    "https://cdn.jsdelivr.net/gh/InfiCoda/recipe-app-ota@main/bundles/dist-0.4.0.zip",
+    "https://inficoda.github.io/recipe-app-ota/bundles/dist-0.4.0.zip"
   ]
 }
