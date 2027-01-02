@@ -1,15 +1,15 @@
 {
-  "version": "0.4.2",
+  "version": "0.4.3",
   "minNativeVersion": "0.4.1",
-  "publishedAt": "2027-01-01T14:16:57.925Z",
-  "notes": "feat(ai): auto-fetch and classify AI models in settings and optimize OTA manifest checks (v0.4.2)",
-  "bundleFile": "bundles/dist-0.4.2.dat",
-  "checksum": "283d9fc12404684b1e93298710677f579fd29a553121df69e491b531a96c04d7",
+  "publishedAt": "2027-01-02T10:18:09.942Z",
+  "notes": "feat(settings): split text/image AI configs, polish settings UI, and release OTA v0.4.3",
+  "bundleFile": "bundles/dist-0.4.3.dat",
+  "checksum": "4210f454c33f49f690abc17ecc7c316978f2ae80b3388ac9fa0d97bb962218cf",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/InfiCoda/recipe-app-ota@v0.4.2/bundles/dist-0.4.2.dat",
-    "https://fastly.jsdelivr.net/gh/InfiCoda/recipe-app-ota@v0.4.2/bundles/dist-0.4.2.dat",
-    "https://gcore.jsdelivr.net/gh/InfiCoda/recipe-app-ota@v0.4.2/bundles/dist-0.4.2.dat",
-    "https://inficoda.github.io/recipe-app-ota/bundles/dist-0.4.2.dat",
-    "https://raw.githubusercontent.com/InfiCoda/recipe-app-ota/v0.4.2/bundles/dist-0.4.2.dat"
+    "https://cdn.jsdelivr.net/gh/InfiCoda/recipe-app-ota@v0.4.3/bundles/dist-0.4.3.dat",
+    "https://fastly.jsdelivr.net/gh/InfiCoda/recipe-app-ota@v0.4.3/bundles/dist-0.4.3.dat",
+    "https://gcore.jsdelivr.net/gh/InfiCoda/recipe-app-ota@v0.4.3/bundles/dist-0.4.3.dat",
+    "https://inficoda.github.io/recipe-app-ota/bundles/dist-0.4.3.dat",
+    "https://raw.githubusercontent.com/InfiCoda/recipe-app-ota/v0.4.3/bundles/dist-0.4.3.dat"
   ]
 }
