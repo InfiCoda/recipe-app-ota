@@ -1,15 +1,15 @@
 {
-  "version": "0.4.3",
+  "version": "0.4.4",
   "minNativeVersion": "0.4.1",
-  "publishedAt": "2027-01-02T10:18:09.942Z",
-  "notes": "feat(settings): split text/image AI configs, polish settings UI, and release OTA v0.4.3",
-  "bundleFile": "bundles/dist-0.4.3.dat",
-  "checksum": "4210f454c33f49f690abc17ecc7c316978f2ae80b3388ac9fa0d97bb962218cf",
+  "publishedAt": "2027-01-02T10:47:13.489Z",
+  "notes": "feat(ux): add long-press multi-select batch ops, fix editor input overflow and bottom safe areas (v0.4.4)",
+  "bundleFile": "bundles/dist-0.4.4.dat",
+  "checksum": "d209bd11725659c6c5224f2ba7aefc00287b2ac2fdcaff778c0853aa26b2d6ea",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/InfiCoda/recipe-app-ota@v0.4.3/bundles/dist-0.4.3.dat",
-    "https://fastly.jsdelivr.net/gh/InfiCoda/recipe-app-ota@v0.4.3/bundles/dist-0.4.3.dat",
-    "https://gcore.jsdelivr.net/gh/InfiCoda/recipe-app-ota@v0.4.3/bundles/dist-0.4.3.dat",
-    "https://inficoda.github.io/recipe-app-ota/bundles/dist-0.4.3.dat",
-    "https://raw.githubusercontent.com/InfiCoda/recipe-app-ota/v0.4.3/bundles/dist-0.4.3.dat"
+    "https://cdn.jsdelivr.net/gh/InfiCoda/recipe-app-ota@v0.4.4/bundles/dist-0.4.4.dat",
+    "https://fastly.jsdelivr.net/gh/InfiCoda/recipe-app-ota@v0.4.4/bundles/dist-0.4.4.dat",
+    "https://gcore.jsdelivr.net/gh/InfiCoda/recipe-app-ota@v0.4.4/bundles/dist-0.4.4.dat",
+    "https://inficoda.github.io/recipe-app-ota/bundles/dist-0.4.4.dat",
+    "https://raw.githubusercontent.com/InfiCoda/recipe-app-ota/v0.4.4/bundles/dist-0.4.4.dat"
   ]
 }
